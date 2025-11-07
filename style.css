@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 20px;
+  flex-direction: column;
+}
+
+.container {
+  width: 90%;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Neon sarlavha */
+.neon-title {
+  font-size: 3rem;
+  color: #0ff;
+  text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff;
+  margin-bottom: 20px;
+  animation: neonPulse 1.5s infinite alternate;
+}
+
+@keyframes neonPulse {
+  0% { text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff; }
+  50% { text-shadow: 0 0 20px #0ff, 0 0 40px #0ff, 0 0 60px #0ff; }
+  100% { text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff; }
+}
+
+.goal-form input,
+.goal-form button {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+}
+
+.goal-form input {
+  background-color: #eee;
+}
+
+.goal-form button {
+  background: #0ff;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+  transition: 0.3s;
+}
+
+.goal-form button:hover {
+  box-shadow: 0 0 20px #0ff, 0 0 40px #0ff;
+}
+
+#goalList {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.goal-item {
+  background: #111;
+  color: #0ff;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #0ff;
+}
+
+.goal-item button {
+  margin-left: 10px;
+  background: #f00;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.neon-motivation {
+  margin-top: 30px;
+  font-size: 1.5rem;
+  text-align: center;
+  background: linear-gradient(90deg, #ff00ff, #00ffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: neonText 3s infinite alternate;
+}
+
+@keyframes neonText {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+canvas {
+  margin-top: 30px;
+  max-width: 100%;
+}
+
+@media (max-width: 480px) {
+  .neon-title { font-size: 2rem; }
+  .goal-form input, .goal-form button { width: 90%; font-size: 0.9rem; }
+}
